@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Raleway:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">NEON TIC TAC TOE</h1>
+        
+        <div class="controls">
+            <div class="mode-select">
+                <button id="mode-human" class="btn active">Human vs Human</button>
+                <button id="mode-ai" class="btn">AI vs Human</button>
+            </div>
+            <div class="difficulty-select" id="difficulty-container" style="display: none;">
+                <button id="diff-easy" class="btn diff-btn">Easy</button>
+                <button id="diff-medium" class="btn diff-btn">Medium</button>
+                <button id="diff-hard" class="btn diff-btn active">Hard</button>
+            </div>
+        </div>
+
+        <div class="status-display" id="status">Player X's Turn</div>
+
+        <div class="game-board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <button id="restart" class="btn restart-btn">RESTART GAME</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
